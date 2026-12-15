@@ -150,7 +150,7 @@ export default async function Contact({ params: { locale } }) {
                     {t('contactInfo.location.title')}
                   </h3>
                   <a
-                    href="https://maps.app.goo.gl/3upKShfadtcvjF9A9?g_st=aw"
+                    href="https://www.google.com/maps/search/?api=1&query=Strevelsweg+700+3083AS+Rotterdam+Netherlands"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-base sm:text-lg text-gray-600 dark:text-gray-400 hover:text-agri-600 dark:hover:text-agri-400 transition-colors duration-300"
